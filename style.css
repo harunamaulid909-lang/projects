@@ -1,0 +1,28 @@
+body{
+    background-color: green;
+    
+}
+header{
+    font-size: larger;
+    text-align: center;
+    font-weight: bold;
+    background-color: azure;
+    
+}
+footer{
+font-style: italic;
+background-color: blue;
+text-align: right;
+
+}
+nav{
+    background-color: peru;
+    text-decoration-color: aqua;
+    text-shadow: 0cqw;
+}
+table{
+    background-color: red;
+    th{
+        background-color: chartreuse;
+    }
+}
